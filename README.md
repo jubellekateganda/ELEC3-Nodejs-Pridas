@@ -50,6 +50,7 @@ node set1/n3-file-manager/index.js read notes.txt
 | Activity | Description |
 | --- | --- |
 | [N4 - Basic HTTP Server](set2/n4-server/) | Serves Home, About, Contact, and a 404 page using the built-in HTTP module. |
+| [N5 - Courses API](set2/n5-api/) | Lists, finds, adds, updates, and deletes courses with JSON responses. |
 
 ### N4 - Run from the repository root
 
@@ -62,3 +63,13 @@ Open http://localhost:8000/ in a browser. Use /about and /contact for the other 
 ![N4 Home page with the address bar and startup message](set2/n4-server/screenshots/N4_HOME.png)
 
 [About](set2/n4-server/screenshots/N4_ABOUT.png) | [Contact](set2/n4-server/screenshots/N4_CONTACT.png) | [404 page](set2/n4-server/screenshots/N4_NOT_FOUND.png)
+
+### N5 - Run from the repository root
+
+```powershell
+node set2/n5-api/index.js
+```
+
+Send GET http://localhost:3000/api/courses in Postman to display the three sample courses. See the [endpoint guide](set2/n5-api/README.md) for all five operations. Data resets when the server restarts.
+
+![N5 GET all courses with 200 OK and the server startup message](set2/n5-api/screenshots/N5_GET_ALL.png)
