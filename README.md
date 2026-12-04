@@ -51,6 +51,7 @@ node set1/n3-file-manager/index.js read notes.txt
 | --- | --- |
 | [N4 - Basic HTTP Server](set2/n4-server/) | Serves Home, About, Contact, and a 404 page using the built-in HTTP module. |
 | [N5 - Courses API](set2/n5-api/) | Lists, finds, adds, updates, and deletes courses with JSON responses. |
+| [N6 - Middleware and API Testing](set2/n6-middleware/) | Adds a request logger and shared JSON header to the courses API. |
 
 ### N4 - Run from the repository root
 
@@ -73,3 +74,13 @@ node set2/n5-api/index.js
 Send GET http://localhost:3000/api/courses in Postman to display the three sample courses. See the [endpoint guide](set2/n5-api/README.md) for all five operations. Data resets when the server restarts.
 
 ![N5 GET all courses with 200 OK and the server startup message](set2/n5-api/screenshots/N5_GET_ALL.png)
+
+### N6 - Run from the repository root
+
+```powershell
+node set2/n6-middleware/index.js
+```
+
+Use Postman with http://localhost:3001/api/courses. Both middleware functions call next() before routing. See the [endpoint guide and five screenshots](set2/n6-middleware/README.md) and [written answers](set2/n6-middleware/N6_answers.docx).
+
+![N6 successful DELETE response and terminal logs for all five endpoints](set2/n6-middleware/screenshots/N6_DELETE.png)
