@@ -44,3 +44,21 @@ node set1/n3-file-manager/index.js read notes.txt
 ![N3 create, read, update, and delete](set1/n3-file-manager/screenshots/n3-file-operations.png)
 
 ![N3 listing full paths, filenames, extensions, and contents](set1/n3-file-manager/screenshots/n3-list-files.png)
+
+## Set 2
+
+| Activity | Description |
+| --- | --- |
+| [N4 - Basic HTTP Server](set2/n4-server/) | Serves Home, About, Contact, and a 404 page using the built-in HTTP module. |
+
+### N4 - Run from the repository root
+
+```powershell
+node set2/n4-server/index.js
+```
+
+Open http://localhost:8000/ in a browser. Use /about and /contact for the other pages; /missing returns 404. Stop the server with Ctrl+C.
+
+![N4 Home page with the address bar and startup message](set2/n4-server/screenshots/N4_HOME.png)
+
+[About](set2/n4-server/screenshots/N4_ABOUT.png) | [Contact](set2/n4-server/screenshots/N4_CONTACT.png) | [404 page](set2/n4-server/screenshots/N4_NOT_FOUND.png)
